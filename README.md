@@ -50,6 +50,22 @@ The application follows a layered architecture:
 ![Payroll Processing](payroll-processing.png)
 
 
+## Selected Code Samples
+
+The following classes demonstrate the layered architecture
+through the employment contract management module.
+
+| Layer | Code Sample |
+| --- | --- |
+| Domain | [ContractEntity](code-samples/entities/ContractEntity.java) |
+| Repository | [ContractRepository](code-samples/repositories/ContractRepository.java) |
+| Service | [ContractService](code-samples/services/ContractService.java) |
+| Presentation | [ContractFormDialog](code-samples/views/ContractFormDialog.java) |
+
+These are selected excerpts from the application and are
+not intended to run as a standalone project.
+
+
 ## Project Status
 
 Currently under active development.
