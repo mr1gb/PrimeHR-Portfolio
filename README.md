@@ -34,6 +34,22 @@ The application follows a layered architecture:
 - Repository Layer (Data Access)
 - Domain Layer (JPA Entities)
 
+
+## Application Screenshots
+
+### Module Selection
+![Module Selection](chooseSide.png)
+
+### Human Resources Dashboard
+![HR Dashboard](HRdesktop.png)
+
+### Employee Management
+![Employee Management](employee-management.png)
+
+### Payroll Processing
+![Payroll Processing](payroll-processing.png)
+
+
 ## Project Status
 
 Currently under active development.
